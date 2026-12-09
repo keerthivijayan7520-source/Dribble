@@ -26,6 +26,7 @@ Create a HTML file and include the needed Bootstrap components.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
 Index.html
 
 <!DOCTYPE html>
@@ -340,7 +341,7 @@ Index.html
 
 </body>
 </html>
-
+```
 ## OUTPUT:
 ![alt text](image.png)
 ![alt text](image-1.png)
